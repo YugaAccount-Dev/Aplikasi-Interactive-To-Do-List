@@ -1,0 +1,66 @@
+{
+  "version": 2,
+  "updatedAt": "2026-12-05T02:41:45.868Z",
+  "tasks": [
+    {
+      "id": "7d30acef-4cce-49df-ae85-94539983462a",
+      "title": "Pending dashboard task",
+      "description": "",
+      "categoryId": "personal",
+      "priority": "medium",
+      "deadline": "",
+      "subtasks": [],
+      "recurrence": null,
+      "status": "todo",
+      "createdAt": "2026-12-05T02:41:43.352Z",
+      "updatedAt": "2026-12-05T02:41:43.352Z",
+      "completedAt": null
+    },
+    {
+      "id": "fe9b479f-73c8-4e96-897e-ca27d2b375bf",
+      "title": "Completed dashboard task",
+      "description": "",
+      "categoryId": "personal",
+      "priority": "medium",
+      "deadline": "2026-12-04",
+      "subtasks": [],
+      "recurrence": null,
+      "status": "completed",
+      "createdAt": "2026-12-05T02:41:42.486Z",
+      "updatedAt": "2026-12-05T02:41:43.104Z",
+      "completedAt": "2026-12-05T02:41:43.104Z"
+    }
+  ],
+  "categories": [
+    {
+      "id": "personal",
+      "name": "Personal",
+      "color": "violet"
+    },
+    {
+      "id": "work",
+      "name": "Work",
+      "color": "blue"
+    },
+    {
+      "id": "study",
+      "name": "Study",
+      "color": "teal"
+    },
+    {
+      "id": "shopping",
+      "name": "Shopping",
+      "color": "orange"
+    },
+    {
+      "id": "health",
+      "name": "Health",
+      "color": "green"
+    },
+    {
+      "id": "other",
+      "name": "Other",
+      "color": "pink"
+    }
+  ]
+}
